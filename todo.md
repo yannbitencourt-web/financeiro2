@@ -1,0 +1,4 @@
+- [x] Gerar pacote compactado dos arquivos-fonte do site.
+- [x] Anexar o relatório de testes e o pacote do site ao usuário.
+- [x] Reescrever o relatório com linguagem simples e foco nos testes do site.
+- [x] Entregar a versão simplificada ao usuário.
